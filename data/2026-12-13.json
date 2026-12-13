@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "date_label": "Minggu, 13 Desember 2026",
-  "count": 11,
+  "count": 12,
   "jobs": [
     {
       "id": 19228,
@@ -56,6 +56,12 @@
       "company": "MY LAUNDRY",
       "title": "Kasir Laundry",
       "blogger_url": "https://www.mintainfo.com/2026/12/kasir-laundry-di-my-laundry-pekanbaru.html"
+    },
+    {
+      "id": 19196,
+      "company": "Cobek Merapi",
+      "title": "Dishwasher",
+      "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-dishwasher-di-cobek-merapi.html"
     },
     {
       "id": 19193,
