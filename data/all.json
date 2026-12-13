@@ -1,6 +1,13 @@
 {
-  "count": 1,
+  "count": 2,
   "jobs": [
+    {
+      "id": 19202,
+      "company": "Golden Dragon Electronic",
+      "title": "Admin & Helper",
+      "blogger_url": "https://www.mintainfo.com/2026/12/admin-helper-di-golden-dragon.html",
+      "date_label": "Minggu, 13 Desember 2026"
+    },
     {
       "id": 19206,
       "company": "Kantor Akuntan Publik Drs. Selamat Sinuraya & Rekan",
