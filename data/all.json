@@ -1,6 +1,13 @@
 {
-  "count": 3,
+  "count": 4,
   "jobs": [
+    {
+      "id": 19200,
+      "company": "MY LAUNDRY",
+      "title": "Kasir Laundry",
+      "blogger_url": "https://www.mintainfo.com/2026/12/kasir-laundry-di-my-laundry-pekanbaru.html",
+      "date_label": "Minggu, 13 Desember 2026"
+    },
     {
       "id": 19203,
       "company": "Mische Aesthetic Clinic",

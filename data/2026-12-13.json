@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "date_label": "Minggu, 13 Desember 2026",
-  "count": 3,
+  "count": 4,
   "jobs": [
     {
       "id": 19206,
@@ -20,6 +20,12 @@
       "company": "Golden Dragon Electronic",
       "title": "Admin & Helper",
       "blogger_url": "https://www.mintainfo.com/2026/12/admin-helper-di-golden-dragon.html"
+    },
+    {
+      "id": 19200,
+      "company": "MY LAUNDRY",
+      "title": "Kasir Laundry",
+      "blogger_url": "https://www.mintainfo.com/2026/12/kasir-laundry-di-my-laundry-pekanbaru.html"
     }
   ]
 }
