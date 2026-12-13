@@ -1,13 +1,19 @@
 {
   "date": "2026-12-13",
   "date_label": "Minggu, 13 Desember 2026",
-  "count": 2,
+  "count": 3,
   "jobs": [
     {
       "id": 19206,
       "company": "Kantor Akuntan Publik Drs. Selamat Sinuraya & Rekan",
       "title": "Auditor Senior & Auditor",
       "blogger_url": "https://www.mintainfo.com/2026/12/kantor-akuntan-publik-drs-selamat.html"
+    },
+    {
+      "id": 19203,
+      "company": "Mische Aesthetic Clinic",
+      "title": "Perawat / Bidan",
+      "blogger_url": "https://www.mintainfo.com/2026/12/mische-aesthetic-clinic-buka-lowongan.html"
     },
     {
       "id": 19202,

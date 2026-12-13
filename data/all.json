@@ -1,6 +1,13 @@
 {
-  "count": 2,
+  "count": 3,
   "jobs": [
+    {
+      "id": 19203,
+      "company": "Mische Aesthetic Clinic",
+      "title": "Perawat / Bidan",
+      "blogger_url": "https://www.mintainfo.com/2026/12/mische-aesthetic-clinic-buka-lowongan.html",
+      "date_label": "Minggu, 13 Desember 2026"
+    },
     {
       "id": 19202,
       "company": "Golden Dragon Electronic",
