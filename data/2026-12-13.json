@@ -1,7 +1,7 @@
 {
   "date": "2026-12-13",
   "date_label": "Minggu, 13 Desember 2026",
-  "count": 8,
+  "count": 9,
   "jobs": [
     {
       "id": 19224,
@@ -44,6 +44,12 @@
       "company": "MY LAUNDRY",
       "title": "Kasir Laundry",
       "blogger_url": "https://www.mintainfo.com/2026/12/kasir-laundry-di-my-laundry-pekanbaru.html"
+    },
+    {
+      "id": 19193,
+      "company": "Kopitiam Titik Temu",
+      "title": "WAITERS & Posisi Lainnya",
+      "blogger_url": "https://www.mintainfo.com/2026/12/waiters-posisi-lainnya-di-kopitiam.html"
     },
     {
       "id": 19192,
