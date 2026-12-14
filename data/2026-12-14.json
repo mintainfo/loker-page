@@ -1,8 +1,14 @@
 {
   "date": "2026-12-14",
   "date_label": "Senin, 14 Desember 2026",
-  "count": 6,
+  "count": 7,
   "jobs": [
+    {
+      "id": 19338,
+      "company": "Bakso Solo Balapan",
+      "title": "Waiters & Kasir",
+      "blogger_url": "https://www.mintainfo.com/2026/12/waiters-kasir-di-bakso-solo-balapan.html"
+    },
     {
       "id": 19337,
       "company": "Teh Tarik Arion",
