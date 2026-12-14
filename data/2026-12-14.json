@@ -1,8 +1,14 @@
 {
   "date": "2026-12-14",
   "date_label": "Senin, 14 Desember 2026",
-  "count": 1,
+  "count": 2,
   "jobs": [
+    {
+      "id": 19256,
+      "company": "Tidak Diketahui",
+      "title": "GYM STAFF/ADMIN",
+      "blogger_url": "https://www.mintainfo.com/2026/12/gym-staffadmin-di-tidak-diketahui.html"
+    },
     {
       "id": 19252,
       "company": "Ikonyoko Cake & Dessert",
