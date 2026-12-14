@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "date_label": "Senin, 14 Desember 2026",
-  "count": 11,
+  "count": 12,
   "jobs": [
     {
       "id": 19374,
@@ -20,6 +20,12 @@
       "company": "Kepengen Geprek",
       "title": "Staff",
       "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-staff-di-kepengen-geprek.html"
+    },
+    {
+      "id": 19339,
+      "company": "Circle Mahjong Caffe",
+      "title": "BARISTA & Posisi Lainnya",
+      "blogger_url": "https://www.mintainfo.com/2026/12/circle-mahjong-caffe-buka-lowongan.html"
     },
     {
       "id": 19338,
