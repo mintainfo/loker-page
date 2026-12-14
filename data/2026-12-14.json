@@ -1,8 +1,14 @@
 {
   "date": "2026-12-14",
   "date_label": "Senin, 14 Desember 2026",
-  "count": 2,
+  "count": 3,
   "jobs": [
+    {
+      "id": 19265,
+      "company": "Klinik & Apotek Anuvia Medika",
+      "title": "Asisten Apoteker",
+      "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-asisten-apoteker-di-klinik.html"
+    },
     {
       "id": 19256,
       "company": "Tidak Diketahui",
