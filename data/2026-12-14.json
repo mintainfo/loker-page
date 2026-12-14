@@ -1,7 +1,7 @@
 {
   "date": "2026-12-14",
   "date_label": "Senin, 14 Desember 2026",
-  "count": 7,
+  "count": 8,
   "jobs": [
     {
       "id": 19338,
@@ -20,6 +20,12 @@
       "company": "Pixel Billiards",
       "title": "Racker / Marka",
       "blogger_url": "https://www.mintainfo.com/2026/12/loker-racker-marka-terbaru-pixel.html"
+    },
+    {
+      "id": 19329,
+      "company": "Es Teh Padamu Negeri",
+      "title": "Karyawati Booth Container",
+      "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-karyawati-booth-container-di.html"
     },
     {
       "id": 19287,
