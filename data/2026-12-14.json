@@ -1,8 +1,14 @@
 {
   "date": "2026-12-14",
   "date_label": "Senin, 14 Desember 2026",
-  "count": 5,
+  "count": 6,
   "jobs": [
+    {
+      "id": 19337,
+      "company": "Teh Tarik Arion",
+      "title": "Team Riders",
+      "blogger_url": "https://www.mintainfo.com/2026/12/teh-tarik-arion-buka-lowongan-team.html"
+    },
     {
       "id": 19336,
       "company": "Pixel Billiards",
