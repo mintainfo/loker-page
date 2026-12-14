@@ -1,8 +1,14 @@
 {
   "date": "2026-12-14",
   "date_label": "Senin, 14 Desember 2026",
-  "count": 9,
+  "count": 10,
   "jobs": [
+    {
+      "id": 19373,
+      "company": "FAM DENTAL CARE",
+      "title": "Dental Assistant",
+      "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-dental-assistant-di-fam.html"
+    },
     {
       "id": 19361,
       "company": "Kepengen Geprek",
