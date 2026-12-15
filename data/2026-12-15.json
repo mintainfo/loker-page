@@ -1,8 +1,14 @@
 {
   "date": "2026-12-15",
   "date_label": "Selasa, 15 Desember 2026",
-  "count": 3,
+  "count": 4,
   "jobs": [
+    {
+      "id": 19469,
+      "company": "Perkantoran Sudirman Raya, Blok D3. Marpoyan Damai",
+      "title": "Quantity Surveyor MEP (QS)",
+      "blogger_url": "https://www.mintainfo.com/2026/12/quantity-surveyor-mep-qs-di-perkantoran.html"
+    },
     {
       "id": 19454,
       "company": "Romesa Dental Care",
