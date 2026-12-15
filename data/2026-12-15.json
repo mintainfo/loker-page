@@ -1,8 +1,14 @@
 {
   "date": "2026-12-15",
   "date_label": "Selasa, 15 Desember 2026",
-  "count": 1,
+  "count": 2,
   "jobs": [
+    {
+      "id": 19454,
+      "company": "Romesa Dental Care",
+      "title": "Customer Care",
+      "blogger_url": "https://www.mintainfo.com/2026/12/romesa-dental-care-buka-lowongan.html"
+    },
     {
       "id": 19421,
       "company": "Green Smoothie Factory",
