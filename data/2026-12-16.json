@@ -1,13 +1,19 @@
 {
   "date": "2026-12-16",
   "date_label": "Rabu, 16 Desember 2026",
-  "count": 3,
+  "count": 4,
   "jobs": [
     {
       "id": 19696,
       "company": "Apotik ASEAN 6",
       "title": "Asisten Apoteker",
       "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-asisten-apoteker-di-apotik.html"
+    },
+    {
+      "id": 19598,
+      "company": "SLV Aesthetic Clinic",
+      "title": "Dokter Aesthetic & Posisi Lainnya",
+      "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-dokter-aesthetic-posisi.html"
     },
     {
       "id": 19597,
