@@ -1,13 +1,19 @@
 {
   "date": "2026-12-16",
   "date_label": "Rabu, 16 Desember 2026",
-  "count": 4,
+  "count": 5,
   "jobs": [
     {
       "id": 19696,
       "company": "Apotik ASEAN 6",
       "title": "Asisten Apoteker",
       "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-asisten-apoteker-di-apotik.html"
+    },
+    {
+      "id": 19624,
+      "company": "Klinik Alifin",
+      "title": "Dokter Gigi",
+      "blogger_url": "https://www.mintainfo.com/2026/12/dokter-gigi-di-klinik-alifin-pekanbaru.html"
     },
     {
       "id": 19598,

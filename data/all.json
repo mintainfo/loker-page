@@ -1,6 +1,13 @@
 {
-  "count": 34,
+  "count": 35,
   "jobs": [
+    {
+      "id": 19624,
+      "company": "Klinik Alifin",
+      "title": "Dokter Gigi",
+      "blogger_url": "https://www.mintainfo.com/2026/12/dokter-gigi-di-klinik-alifin-pekanbaru.html",
+      "date_label": "Rabu, 16 Desember 2026"
+    },
     {
       "id": 19598,
       "company": "SLV Aesthetic Clinic",
