@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 16,
+  "count": 17,
   "jobs": [
     {
       "id": 19789,
@@ -14,6 +14,12 @@
       "company": "RM Ranah Salero",
       "title": "Palung & Posisi Lainnya",
       "blogger_url": "https://www.mintainfo.com/2026/12/rm-ranah-salero-buka-lowongan-palung.html"
+    },
+    {
+      "id": 19784,
+      "company": "Rakken Coffee Panam",
+      "title": "Cleaning Service",
+      "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-cleaning-service-di-rakken.html"
     },
     {
       "id": 19783,
