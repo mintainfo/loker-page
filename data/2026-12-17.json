@@ -1,8 +1,14 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 7,
+  "count": 8,
   "jobs": [
+    {
+      "id": 19726,
+      "company": "Tangkelekopi",
+      "title": "Cook Helper",
+      "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-cook-helper-di-tangkelekopi.html"
+    },
     {
       "id": 19725,
       "company": "Ha Na Mi Baby Store",
