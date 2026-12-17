@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 22,
+  "count": 23,
   "jobs": [
     {
       "id": 19794,
@@ -122,6 +122,12 @@
       "company": "Warisan Uncle",
       "title": "Cook & Posisi Lainnya",
       "blogger_url": "https://www.mintainfo.com/2026/12/loker-cook-posisi-lainnya-terbaru.html"
+    },
+    {
+      "id": 19586,
+      "company": "V-TECH COMPUTER",
+      "title": "Sales Counter",
+      "blogger_url": "https://www.mintainfo.com/2026/12/loker-sales-counter-terbaru-v-tech.html"
     },
     {
       "id": 19585,
