@@ -1,8 +1,14 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 2,
+  "count": 3,
   "jobs": [
+    {
+      "id": 19591,
+      "company": "STM Sate Tanjung Mulia",
+      "title": "Bar & Kitchen",
+      "blogger_url": "https://www.mintainfo.com/2026/12/loker-bar-kitchen-terbaru-stm-sate.html"
+    },
     {
       "id": 19587,
       "company": "Warisan Uncle",
