@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 21,
+  "count": 22,
   "jobs": [
     {
       "id": 19794,
@@ -68,6 +68,12 @@
       "company": "Thai Smoothies",
       "title": "Crew Outlet",
       "blogger_url": "https://www.mintainfo.com/2026/12/crew-outlet-di-thai-smoothies-pekanbaru.html"
+    },
+    {
+      "id": 19688,
+      "company": "Angetin",
+      "title": "Koki (Masakan Nusantara)",
+      "blogger_url": "https://www.mintainfo.com/2026/12/angetin-buka-lowongan-koki-masakan.html"
     },
     {
       "id": 19687,
