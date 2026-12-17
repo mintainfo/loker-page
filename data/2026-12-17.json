@@ -1,13 +1,19 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 3,
+  "count": 4,
   "jobs": [
     {
       "id": 19591,
       "company": "STM Sate Tanjung Mulia",
       "title": "Bar & Kitchen",
       "blogger_url": "https://www.mintainfo.com/2026/12/loker-bar-kitchen-terbaru-stm-sate.html"
+    },
+    {
+      "id": 19589,
+      "company": "Teko Kopi Indonesia",
+      "title": "Waiters & Posisi Lainnya",
+      "blogger_url": "https://www.mintainfo.com/2026/12/teko-kopi-indonesia-buka-lowongan.html"
     },
     {
       "id": 19587,
