@@ -1,8 +1,14 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 24,
+  "count": 25,
   "jobs": [
+    {
+      "id": 19824,
+      "company": "Klinik Utama dr. Misbah Yossudarsso",
+      "title": "Perawat & Posisi Lainnya",
+      "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-perawat-posisi-lainnya-di.html"
+    },
     {
       "id": 19818,
       "company": "Tober Sticker",
