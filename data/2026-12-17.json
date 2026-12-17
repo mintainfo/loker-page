@@ -1,8 +1,14 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 13,
+  "count": 14,
   "jobs": [
+    {
+      "id": 19789,
+      "company": "Planet Surf",
+      "title": "Sales Team",
+      "blogger_url": "https://www.mintainfo.com/2026/12/planet-surf-buka-lowongan-sales-team.html"
+    },
     {
       "id": 19726,
       "company": "Tangkelekopi",
