@@ -1,8 +1,14 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 1,
+  "count": 2,
   "jobs": [
+    {
+      "id": 19587,
+      "company": "Warisan Uncle",
+      "title": "Cook & Posisi Lainnya",
+      "blogger_url": "https://www.mintainfo.com/2026/12/loker-cook-posisi-lainnya-terbaru.html"
+    },
     {
       "id": 19585,
       "company": "Yamie Curry",
