@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 9,
+  "count": 10,
   "jobs": [
     {
       "id": 19726,
@@ -20,6 +20,12 @@
       "company": "Thai Smoothies",
       "title": "Crew Outlet",
       "blogger_url": "https://www.mintainfo.com/2026/12/crew-outlet-di-thai-smoothies-pekanbaru.html"
+    },
+    {
+      "id": 19626,
+      "company": "Simobil",
+      "title": "Admin & Social Media",
+      "blogger_url": "https://www.mintainfo.com/2026/12/simobil-buka-lowongan-admin-social.html"
     },
     {
       "id": 19622,
