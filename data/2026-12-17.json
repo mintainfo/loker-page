@@ -1,8 +1,14 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 5,
+  "count": 6,
   "jobs": [
+    {
+      "id": 19723,
+      "company": "Thai Smoothies",
+      "title": "Crew Outlet",
+      "blogger_url": "https://www.mintainfo.com/2026/12/crew-outlet-di-thai-smoothies-pekanbaru.html"
+    },
     {
       "id": 19591,
       "company": "STM Sate Tanjung Mulia",
