@@ -1,8 +1,14 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 23,
+  "count": 24,
   "jobs": [
+    {
+      "id": 19818,
+      "company": "Tober Sticker",
+      "title": "Graphic Designer & Posisi Lainnya",
+      "blogger_url": "https://www.mintainfo.com/2026/12/tober-sticker-buka-lowongan-graphic.html"
+    },
     {
       "id": 19794,
       "company": "FIVO LAUNDRY",
