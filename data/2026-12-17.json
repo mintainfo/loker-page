@@ -1,7 +1,7 @@
 {
   "date": "2026-12-17",
   "date_label": "Kamis, 17 Desember 2026",
-  "count": 4,
+  "count": 5,
   "jobs": [
     {
       "id": 19591,
@@ -26,6 +26,12 @@
       "company": "Yamie Curry",
       "title": "Penjaga Booth F&B",
       "blogger_url": "https://www.mintainfo.com/2026/12/loker-penjaga-booth-f-terbaru-yamie.html"
+    },
+    {
+      "id": 19426,
+      "company": "Immortal Esports Arena",
+      "title": "Office Boy",
+      "blogger_url": "https://www.mintainfo.com/2026/12/immortal-esports-arena-buka-lowongan.html"
     }
   ]
 }
