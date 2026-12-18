@@ -1,13 +1,19 @@
 {
   "date": "2026-12-18",
   "date_label": "Jumat, 18 Desember 2026",
-  "count": 1,
+  "count": 2,
   "jobs": [
     {
       "id": 19781,
       "company": "Ampera Purnama",
       "title": "KASIR",
       "blogger_url": "https://www.mintainfo.com/2026/12/kasir-di-ampera-purnama-pekanbaru.html"
+    },
+    {
+      "id": 19778,
+      "company": "kerjadipku",
+      "title": "Baby sitter | kaka asuh",
+      "blogger_url": "https://www.mintainfo.com/2026/12/loker-baby-sitter-kaka-asuh-terbaru.html"
     }
   ]
 }
