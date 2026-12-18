@@ -1,7 +1,7 @@
 {
   "date": "2026-12-18",
   "date_label": "Jumat, 18 Desember 2026",
-  "count": 2,
+  "count": 3,
   "jobs": [
     {
       "id": 19781,
@@ -14,6 +14,12 @@
       "company": "kerjadipku",
       "title": "Baby sitter | kaka asuh",
       "blogger_url": "https://www.mintainfo.com/2026/12/loker-baby-sitter-kaka-asuh-terbaru.html"
+    },
+    {
+      "id": 19777,
+      "company": "Dental Clinic drg. Muhammad Rizki",
+      "title": "Asisten DOKTER / PERAWAT",
+      "blogger_url": "https://www.mintainfo.com/2026/12/rekrutmen-asisten-dokter-perawat-di.html"
     }
   ]
 }
